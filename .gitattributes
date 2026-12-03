@@ -1,0 +1,2 @@
+dist/resources/app.asar filter=lfs diff=lfs merge=lfs -text
+dist/LCDPlayer.exe filter=lfs diff=lfs merge=lfs -text
